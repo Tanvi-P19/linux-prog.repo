@@ -1,2 +1,2 @@
-# linux-prog.repo
-Int MSc Sem7
+# linux-prog.repository
+Int MSc Sem7 4th year
